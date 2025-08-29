@@ -1,0 +1,28 @@
+# Network Simulator with Fault Injection & Reinforcement Learning 🤖🌐
+
+## 📌 Overview
+This project is a **network simulation and AI training environment** built in Python.  
+It simulates a computer network with multiple devices, injects random network faults, and uses a reinforcement learning model (placeholder) to train and test automated responses.  
+
+The goal is to demonstrate how **AI agents** can interact with network environments for fault detection, prediction, and recovery.  
+
+---
+
+## 🚀 Features
+- 🔧 **Network Simulation** – Randomly generates a set of network devices with IP addresses and topology.  
+- ⚡ **Fault Injection** – Introduces random faults (e.g., link down, config error, packet loss).  
+- 🧠 **Trainer Module** – Uses a reinforcement learning-style loop to train an AI model.  
+- 📊 **Testing Module** – Evaluates the trained model on simulated test cases.  
+- 🖥️ **Extensible Design** – Modules can be extended with real RL algorithms (Q-Learning, DQN, etc.).  
+
+---
+
+## 🛠️ Tech Stack
+- **Language**: Python 3.x  
+- **Libraries**:  
+  - `random` – for random simulation  
+  - `numpy` – for state representation & training  
+
+---
+
+## 📂 Project Structure
